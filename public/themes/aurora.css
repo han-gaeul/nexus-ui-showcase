@@ -1,0 +1,11 @@
+:root {
+  --bg-primary: #030712;
+  --bg-surface: rgba(15, 23, 42, 0.76);
+  --bg-elevated: rgba(30, 41, 59, 0.84);
+  --border-subtle: rgba(56, 189, 248, 0.22);
+  --text-primary: #f0f9ff;
+  --text-muted: #94a3b8;
+  --accent-primary: #06b6d4;
+  --accent-secondary: #c084fc;
+  --grid-color: rgba(56, 189, 248, 0.09);
+}
